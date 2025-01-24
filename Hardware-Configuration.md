@@ -1,0 +1,1 @@
+Here's where we'll be putting out hardware configuration.
